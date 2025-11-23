@@ -227,7 +227,7 @@ export const SkillsInfo = [
       image: code,
       tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Judge0 API", "Gemini AI", "Redis","Tailwind CSS", "DaisyUI"],
       github: "https://github.com/devvspark/CodeMaster-Online-Coding-Platform",
-      webapp: "https://code-master-online-coding-platform-bt5bfkane.vercel.app/",
+      webapp: "https://coding-platform-woad.vercel.app/",
     },
     {
       id: 1,
