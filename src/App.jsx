@@ -2,6 +2,7 @@
 import './App.css'
 import React from 'react'
 import About from './components/About/About'
+import Achievements from './components/Achievements/Achievements'
 import Skills from './components/Skills/Skills'
 import Work from './components/Work/Work'
 import Education from './components/Education/Education'
@@ -22,8 +23,9 @@ const App = () => {
       <div className="relative pt-20">
         <Navbar />
         <About />
+        <Achievements />
         <Skills />
-        {/* <Experience /> */}
+        <Experience />
         <Work />
         <Education />
         <Contact />

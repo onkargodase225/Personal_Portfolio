@@ -67,7 +67,7 @@ const Work = () => {
       {/* Modal Container */}
       {selectedProject && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 p-4">
-          <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-3xl overflow-hidden relative">
+          <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-3xl max-h-[90vh] overflow-y-auto relative">
             <div className="flex justify-end p-4">
               <button
                 onClick={handleCloseModal}
@@ -92,6 +92,19 @@ const Work = () => {
                 <p className="text-gray-400 mb-6 lg:text-base text-xs">
                   {selectedProject.description}
                 </p>
+                {selectedProject.caseStudy && (
+                  <div className="mb-6 grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-3">
+                    {selectedProject.caseStudy.map((item) => (
+                      <article
+                        key={item.label}
+                        className="min-w-0 rounded-xl border border-white/10 bg-[#111522] p-4"
+                      >
+                        <h4 className="mb-2 text-sm font-semibold text-purple-300">{item.label}</h4>
+                        <p className="break-words text-sm leading-relaxed text-gray-300">{item.detail}</p>
+                      </article>
+                    ))}
+                  </div>
+                )}
                 <div className="flex flex-wrap gap-2 mb-6">
                   {selectedProject.tags.map((tag, index) => (
                     <span

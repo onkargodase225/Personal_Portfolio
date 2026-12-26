@@ -32,11 +32,20 @@ import netlifyLogo from './assets/tech_logo/netlify.png';
 import vercelLogo from './assets/tech_logo/vercel.png';
 import postgreLogo from './assets/tech_logo/postgre.png';
 import csharpLogo from './assets/tech_logo/csharp.png';
-
-// Experience Section Logo's
-import webverseLogo from './assets/company_logo/webverse_logo.png';
-import agcLogo from './assets/company_logo/agc_logo.png';
-import newtonschoolLogo from './assets/company_logo/newtonschool_logo.png';
+import dockerLogo from './assets/tech_logo/docker.png';
+import kubernetesLogo from './assets/tech_logo/kubernetes.png';
+import lambdaLogo from './assets/tech_logo/lambda.png';
+import cloudwatchLogo from './assets/tech_logo/cloudwatch.png';
+import ec2Logo from './assets/tech_logo/ec2.png';
+import s3Logo from './assets/tech_logo/s3.png';
+import vpcLogo from './assets/tech_logo/vpc.png';
+import iamLogo from './assets/tech_logo/iam.png';
+import opensearchLogo from './assets/tech_logo/opensearch.png';
+import genAiLogo from './assets/tech_logo/genAi.png';
+import agenticAiLogo from './assets/tech_logo/agentic_ai.png';
+import gitlabLogo from './assets/tech_logo/gitlab.png';
+import baapLogo from './assets/company_logo/baap_logo.png';
+import connectwiseLogo from './assets/company_logo/connectwise.png';
 
 // Education Section Logo's
 import glaLogo from './assets/education_logo/gla_logo.png';
@@ -62,6 +71,7 @@ import ai from './assets/work_logo/ai.png';
 import job from './assets/work_logo/job.png';
 import weather from './assets/work_logo/weather.png';
 import gitt from './assets/work_logo/gitt.png';
+import relayops from './assets/work_logo/relayops.svg';
 
 
 
@@ -71,53 +81,65 @@ export const SkillsInfo = [
     skills: [
       { name: 'HTML', logo: htmlLogo },
       { name: 'CSS', logo: cssLogo },
-      { name: 'SASS', logo: sassLogo },
       { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'React JS', logo: reactjsLogo },
-      // { name: 'Angular', logo: angularLogo },
-      { name: 'Redux', logo: reduxLogo },
-      // { name: 'Next JS', logo: nextjsLogo },
+      { name: 'React.js', logo: reactjsLogo },
+      { name: 'Redux Toolkit', logo: reduxLogo },
       { name: 'Tailwind CSS', logo: tailwindcssLogo },
-      // { name: 'GSAP', logo: gsapLogo },
-      // { name: 'Material UI', logo: materialuiLogo },
-      // { name: 'Bootstrap', logo: bootstrapLogo },
+      { name: 'DaisyUI' },
+      { name: 'Shadcn UI' },
     ],
   },
   {
     title: 'Backend',
     skills: [
-      // { name: 'Springboot', logo: springbootLogo },
-      { name: 'Node JS', logo: nodejsLogo },
-      { name: 'Express JS', logo: expressjsLogo },
-      { name: 'MySQL', logo: mysqlLogo },
-      { name: 'MongoDB', logo: mongodbLogo },
-      // { name: 'Firebase', logo: firebaseLogo },
-      { name: 'PostgreSQL', logo: postgreLogo },
+      { name: 'Node.js', logo: nodejsLogo },
+      { name: 'Express.js', logo: expressjsLogo },
+      { name: 'Go' },
+      { name: 'REST APIs' },
     ],
   },
   {
     title: 'Languages',
     skills: [
-      // { name: 'C', logo: cLogo },
       { name: 'C++', logo: cppLogo },
       { name: 'Java', logo: javaLogo },
       { name: 'Python', logo: pythonLogo },
-      // { name: 'C-Sharp', logo: csharpLogo },
       { name: 'JavaScript', logo: javascriptLogo },
-      // { name: 'TypeScript', logo: typescriptLogo },
     ],
   },
   {
-    title: 'Tools',
+    title: 'Databases',
+    skills: [
+      { name: 'MongoDB', logo: mongodbLogo },
+      { name: 'MySQL', logo: mysqlLogo },
+      { name: 'PostgreSQL', logo: postgreLogo },
+    ],
+  },
+  {
+    title: 'Developer Tools',
     skills: [
       { name: 'Git', logo: gitLogo },
       { name: 'GitHub', logo: githubLogo },
+      { name: 'GitLab CI/CD', logo: gitlabLogo },
       { name: 'VS Code', logo: vscodeLogo },
       { name: 'Postman', logo: postmanLogo },
-      { name: 'Compass', logo: mcLogo },
-      { name: 'Vercel', logo: vercelLogo },
-      // { name: 'Netlify', logo: netlifyLogo },
-      { name: 'Figma', logo: figmaLogo },
+      { name: 'MongoDB Compass', logo: mcLogo },
+      { name: 'Docker', logo: dockerLogo },
+      { name: 'Kubernetes', logo: kubernetesLogo },
+    ],
+  },
+  {
+    title: 'Cloud & AI',
+    skills: [
+      { name: 'AWS Lambda', logo: lambdaLogo },
+      { name: 'Amazon CloudWatch', logo: cloudwatchLogo },
+      { name: 'Amazon EC2', logo: ec2Logo },
+      { name: 'Amazon S3', logo: s3Logo },
+      { name: 'Amazon VPC', logo: vpcLogo },
+      { name: 'AWS IAM', logo: iamLogo },
+      { name: 'OpenSearch', logo: opensearchLogo },
+      { name: 'Generative AI', logo: genAiLogo },
+      { name: 'Agentic AI', logo: agenticAiLogo },
     ],
   },
 ];
@@ -125,55 +147,37 @@ export const SkillsInfo = [
   export const experiences = [
     {
       id: 0,
-      img: webverseLogo,
-      role: "Fullstack Developer",
-      company: "Webverse Digital",
-      date: "April 2024 - Present",
-      desc: "Developed dynamic and scalable web applications using the MERN stack, handling both frontend and backend development. Collaborated with cross-functional teams to build responsive UI, implement RESTful APIs, and optimize application performance in an agile environment.",
+      initials: "CW",
+      img: connectwiseLogo,
+      role: "Software Engineering Intern",
+      company: "ConnectWise · Onsite",
+      date: "June 2026 – August 2026",
+      highlights: [
+        "Standardized JSON logging across 50+ AWS Lambda functions and 100+ files by upgrading the shared logger and replacing legacy fmt/log statements. Logs became searchable in OpenSearch/ELK, making production issues easier to investigate.",
+        "Expanded migration failure API payloads with failure reports, entity-level metrics, and error summaries, then connected them to Microsoft Teams alerts so the team receives actionable context without piecing details together manually.",
+        "Worked across two repositories and GitLab CI/CD with the receiving team to deliver and validate the notification flow.",
+      ],
       skills: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React JS",
-        "TypeScript",
-        "Node JS",
-        "Tailwind CSS",
-        "MongoDb",
-        "Redux",
-        " Next Js",
+        "Go", "AWS Lambda", "CloudWatch", "OpenSearch", "REST APIs",
+        "Structured Logging", "GitLab CI/CD", "Microsoft Teams Webhooks",
       ],
     },
     {
       id: 1,
-      img: agcLogo,
-      role: "Fullstack Engineer",
-      company: "Agumentik Group of Companies",
-      date: "July 2023 - March 2024",
-      desc: "Contributed to innovative projects as a Fullstack Engineer, leading both frontend and backend development using technologies such as HTML, CSS, JavaScript, PHP, SQL, Bootstrap, and ReactJS. Worked closely with the team to deliver responsive, high-performance web applications and improve user experience through seamless integration of various technologies.",
-      skills: [
-        "ReactJS",
-        "Redux",
-        "JavaScript",
-        "Tailwind CSS",
-        "HTML",
-        "CSS",
-        "SQL",
+      initials: "BAAP",
+      img: baapLogo,
+
+      role: "Backend Developer Intern",
+      company: "Baap Services Private Limited · Onsite",
+      date: "January 2026 – February 2026",
+      highlights: [
+        "Built REST APIs and backend workflows for task creation, assignment, and status updates, enabling the core task tracking flow in an Asana/Jira-style platform.",
+        "Implemented role-based access so task operations follow user permissions, and designed MongoDB schemas to support reliable task data storage and retrieval.",
+        "Organized Node.js and Express modules for maintainability and worked with a mentor to refine API behavior and response time.",
       ],
-    },
-    {
-      id: 2,
-      img: newtonschoolLogo,
-      role: "Frontend Intern",
-      company: "Newton School",
-      date: "September 2021 - August 2022",
-      desc: "Worked as a Frontend Developer Intern, designing and implementing scalable UI components and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Material UI. Collaborated with the design team to translate wireframes and prototypes from Figma into interactive, user-friendly web pages.",
       skills: [
-        "HTML",
-        "CSS",
-        "Javascript",
-        "Bootstrap",
-        "Figma",
-        "Material UI",
+        "Node.js", "Express.js", "MongoDB", "REST APIs", "Backend Workflows",
+        "Role Based Access",
       ],
     },
   ];
@@ -182,9 +186,9 @@ export const SkillsInfo = [
     {
       id: 0,
       img: dyp,
-      school: "D Y Patil College of Engineering, Pune",
+      school: "D.Y. Patil College of Engineering, Akurdi, Pune",
       date: "July 2023 - May 2027(Expected)",
-      grade: "9.37 CGPA",
+      grade: "9.28 CGPA",
       desc: "I am currently pursuing my Bachelor's degree in Engineering (BE) in Computer Science at D Y Patil College of Engineering, Pune. Throughout my course, I have gained knowledge in core computer science subjects such as Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Web Development, and Software Engineering. I actively participate in workshops, technical events, and coding competitions, which help enhance my practical skills and problem-solving abilities. My experience at D Y Patil College continues to shape my technical proficiency and prepare me for a professional career in software development.",
       degree: "Bachelor of Engineering - BE (Computer Engineering)",
     },
@@ -221,46 +225,84 @@ export const SkillsInfo = [
   export const projects = [
     {
       id: 0,
-      title: "CodeMaster-Online Coding Platform",
+      title: "VizAlgo - Interactive DSA Visualizer",
       description:
-        "A full-stack competitive coding platform where users can solve DSA problems, access structured courses, participate in contests, and track progress via leaderboards. Integrated Judge0 API for real-time code execution, Gemini AI for intelligent hints and explanations, and Redis caching for optimized performance.",
-      image: code,
-      tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Judge0 API", "Gemini AI", "Redis","Tailwind CSS", "DaisyUI"],
-      github: "https://github.com/devvspark/CodeMaster-Online-Coding-Platform",
-      webapp: "https://coding-platform-woad.vercel.app/",
-    },
-    {
-      id: 1,
-      title: "NexaAI - Multi-Feature AI Platform",
-      description:
-        "NexaAI – A multi-feature AI platform offering tools like article title generation, blog creation, text-to-image conversion, background/object removal, and resume review — all in one place. Designed to deliver seamless performance, smart automation, and an intuitive user experience.",
-      image: ai,
-      tags: ["React.js", "Node.js", "Express.js", "PostgreSQL (Neon)", "Gemini API", "Clipdrop API", "Cloudinary", "Tailwind CSS"],
-      github: "https://github.com/devvspark/NexaAi",
-      webapp: "https://ai-saas-two-tau.vercel.app/",
-    },
-    {
-      id: 2,
-      title: "VizAlgo-Interactive DSA Visualizer Platform",
-      description:
-        "VizAlgo – A responsive DSA Visualizer Platform built using React.js that demonstrates 6+ algorithms and data structures with smooth step-by-step animations. Designed to help students intuitively understand operations like Stack, Queue, and Linked List through interactive visual components and real-time transitions.", 
+        "A responsive DSA visualizer that demonstrates 6+ algorithms and data structures with step-by-step animations. Interactive Stack, Queue, and Linked List views make operations easier to follow in real time.",
       image: dsa,
-      tags: ["Javascript", "React JS", "Tailwind CSS", "Framer Motion"],
+      tags: ["JavaScript", "React.js", "Tailwind CSS", "Framer Motion"],
       github: "https://github.com/devvspark/DSA-Visualizer",
       webapp: "https://dsa-visualizer-vert.vercel.app/",
     },
     {
-      id: 3,
-      title: "Carrer Bridge-Job Portal Application",
+      id: 1,
+      title: "CodeMaster - Online Coding Platform",
       description:
-        "A responsive Job Portal Application built using React.js and Node.js that connects job seekers and recruiters through an intuitive interface. Includes features like job posting, resume upload, smart search, and application tracking with secure authentication and real-time updates for seamless hiring experience",
+        "A full-stack coding platform for 100+ DSA problems, contests, and progress tracking. Judge0 powers multi-language code execution; a Gemini tutor gives hints and debugging guidance, while Redis caching improved performance by about 20%.",
+      caseStudy: [
+        {
+          label: "Problem",
+          detail: "Coding practice, execution, progress tracking, and personalized help were spread across different tools.",
+        },
+        {
+          label: "What I built",
+          detail: "A MERN platform with 100+ problems, contests, leaderboards, Judge0 execution, and a Gemini tutor for hints and debugging guidance.",
+        },
+        {
+          label: "Outcome",
+          detail: "Redis caching improved performance by about 20%. CodeMaster placed 5th among 120+ teams at DevClash 2025.",
+        },
+      ],
+      image: code,
+      tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Judge0", "Gemini", "Redis"],
+      github: "https://github.com/devvspark/CodeMaster-Online-Coding-Platform",
+      webapp: "https://coding-platform-woad.vercel.app/",
+    },
+    {
+      id: 2,
+      title: "NexaAI - Multi-Feature AI Platform",
+      description:
+        "A full-stack AI platform with generative tools for writing, image creation, background removal, and resume review. Built a responsive React interface and modular Express APIs integrating Gemini and Clipdrop.",
+      image: ai,
+      tags: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Gemini API", "Clipdrop", "Cloudinary"],
+      github: "https://github.com/devvspark/NexaAi",
+      webapp: "https://ai-saas-two-tau.vercel.app/",
+    },
+    {
+      id: 3,
+      title: "RelayOps AI - API Reliability Platform",
+      description:
+        "Built an API integration reliability platform for signed webhook ingestion, durable delivery, exponential retries, dead-letter replay, and live observability. Includes HMAC-SHA256 verification, idempotency, circuit breakers, organization-scoped roles, and Gemini-assisted failure analysis.",
+      caseStudy: [
+        {
+          label: "Problem",
+          detail: "Webhook destination failures and timeouts need reliable retries, a clear event history, and safe recovery tools.",
+        },
+        {
+          label: "What I built",
+          detail: "A signed webhook API and BullMQ worker with HMAC verification, idempotency, exponential backoff, circuit breakers, a dead-letter queue, and replay. The dashboard shows delivery health and Gemini-assisted diagnostics.",
+        },
+        {
+          label: "Outcome",
+          detail: "Teams can inspect individual delivery attempts, identify failed events, and replay them while retaining delivery history and live status updates.",
+        },
+      ],
+      image: relayops,
+      tags: ["React", "Node.js", "MongoDB", "Redis", "BullMQ", "Socket.IO", "Gemini", "Docker"],
+      github: "https://github.com/onkargodase225/RelayopsAI",
+      webapp: "https://relayopsai-nine.vercel.app/",
+    },
+    {
+      id: 4,
+      title: "Career Bridge - Job Portal Application",
+      description:
+        "A responsive job portal connecting job seekers and recruiters with job posting, resume uploads, smart search, and application tracking. Built with secure authentication and real-time updates.",
       image: job,
-      tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS","Clodinary"],
+      tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "Cloudinary"],
       github: "https://github.com/devvspark/CarrerBridge",
       webapp: "https://carrer-bridge-phi.vercel.app/",
     },
     {
-      id: 4,
+      id: 5,
       title: "Github profile Finder",
       description:
         "An interactive web app to search GitHub profiles by username or generate multiple random profiles, built using  JavaScript and GitHub API for real-time data fetching.",
@@ -269,16 +311,16 @@ export const SkillsInfo = [
       // github: "https://github.com/codingmastr/Task-Reminder-Tool",
       // webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
     },
-    {
-      id: 5,
-      title: "Weather App ",
-      description:
-        "An interactive weather application that provides real-time temperature and climate details for any city using a Weather API. Designed with a clean and responsive interface, it enables users to instantly check weather updates, humidity levels, and conditions with a smooth user experience.",
-      image: weather,
-      tags: ["JavaScript", "HTML", "CSS" ,"Weather API"],
-      // github: "https://github.com/codingmastr/Task-Reminder-Tool",
-      // webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
-    },
+    // {
+    //   id: 6,
+    //   title: "Weather App",
+    //   description:
+    //     "An interactive weather application that provides real-time temperature and climate details for any city using a Weather API. Designed with a clean and responsive interface, it enables users to instantly check weather updates, humidity levels, and conditions with a smooth user experience.",
+    //   image: weather,
+    //   tags: ["JavaScript", "HTML", "CSS", "Weather API"],
+    //   // github: "https://github.com/codingmastr/Task-Reminder-Tool",
+    //   // webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
+    // },
     // {
     //   id: 5,
     //   title: "Webverse Digital",
@@ -319,4 +361,4 @@ export const SkillsInfo = [
     //   github: "https://github.com/codingmastr/Image-Background-Remover",
     //   webapp: "https://removeyourbg.netlify.app/",
     // },
-  ];  
+  ];

@@ -5,7 +5,7 @@ const Experience = () => {
   return (
     <section
       id="experience"
-      className="py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custom-2"
+      className="py-24 pb-24 px-[5vw] sm:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custom-2"
     >
       {/* Section Title */}
       <div className="text-center mb-16">
@@ -20,42 +20,40 @@ const Experience = () => {
       {/* Experience Timeline */}
       <div className="relative">
         {/* Vertical line */}
-        <div className="absolute sm:left-1/2 left-6 transform -translate-x-1/2 sm:-translate-x-1/2 w-1 bg-white h-full z-0"></div>
+        <div className="absolute left-3 sm:left-1/2 top-0 bottom-0 w-px sm:w-1 bg-white/70 sm:-translate-x-1/2 z-0"></div>
 
         {/* Experience Entries */}
         {experiences.map((experience, index) => (
           <div
             key={experience.id}
-            className={`relative flex flex-col sm:flex-row items-center mb-24 ${
-              index % 2 === 0 ? "sm:justify-end" : "sm:justify-start"
-            }`}
+            className="relative flex items-start sm:items-center mb-12 sm:mb-20"
           >
             {/* Timeline Circle (Logo) */}
-            <div className="hidden sm:flex absolute left-1/2 transform -translate-x-1/2 z-10">
+            <div className="hidden sm:flex absolute left-1/2 -translate-x-1/2 z-10">
               <div className="bg-white border-4 border-[#8245ec] w-20 h-20 rounded-full flex justify-center items-center shadow-lg">
-                <img
-                  src={experience.img}
-                  alt={experience.company}
-                  className="w-16 h-16 object-cover rounded-full"
-                />
+                {experience.img ? (
+                  <img src={experience.img} alt={`${experience.company} logo`} className="w-14 h-14 object-contain" />
+                ) : (
+                  <span className="text-sm font-bold text-[#8245ec]">{experience.initials}</span>
+                )}
               </div>
             </div>
             {/* For mobile, show logo on the left */}
-            <div className="sm:hidden flex absolute left-0 -translate-x-1/2 z-10">
+            <div className="sm:hidden flex absolute left-3 top-4 -translate-x-1/2 z-10">
               <div className="bg-white border-4 border-[#8245ec] w-14 h-14 rounded-full flex justify-center items-center shadow-lg">
-                <img
-                  src={experience.img}
-                  alt={experience.company}
-                  className="w-10 h-10 object-cover rounded-full"
-                />
+                {experience.img ? (
+                  <img src={experience.img} alt={`${experience.company} logo`} className="w-10 h-10 object-contain" />
+                ) : (
+                  <span className="text-xs font-bold text-[#8245ec]">{experience.initials}</span>
+                )}
               </div>
             </div>
 
             {/* Content Section */}
             <div
-              className={`w-full sm:max-w-md p-4 sm:p-8 rounded-2xl shadow-2xl border border-white bg-gray-900 backdrop-blur-md shadow-[0_0_20px_1px_rgba(130,69,236,0.3)] ${
-                index % 2 === 0 ? "sm:ml-32" : "sm:mr-32"
-              } ml-8 transform transition-transform duration-300 hover:scale-105 z-20`}
+              className={`min-w-0 w-[calc(100%-3rem)] ml-12 p-4 sm:p-8 rounded-2xl shadow-2xl border border-white bg-gray-900 backdrop-blur-md shadow-[0_0_20px_1px_rgba(130,69,236,0.3)] sm:ml-0 sm:w-[calc(50%-3rem)] ${
+                index % 2 === 0 ? "sm:ml-auto" : "sm:mr-auto"
+              } z-20`}
             >
               {/* Role, Company Name, and Date */}
               <div className="flex flex-col justify-between">
@@ -71,7 +69,11 @@ const Experience = () => {
                 <p className="text-sm text-gray-500 mt-2">{experience.date}</p>
               </div>
 
-              <p className="mt-4 text-gray-400">{experience.desc}</p>
+              <ul className="mt-4 list-disc space-y-3 pl-5 text-gray-400 marker:text-[#a855f7]">
+                {experience.highlights.map((highlight) => (
+                  <li key={highlight}>{highlight}</li>
+                ))}
+              </ul>
               <div className="mt-4">
                 <h5 className="font-medium text-white">Skills:</h5>
                 <ul className="flex flex-wrap mt-2">

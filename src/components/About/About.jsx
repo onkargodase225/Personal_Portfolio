@@ -1,8 +1,7 @@
 import React from 'react';
 import { TypeAnimation } from 'react-type-animation';
 import Tilt from 'react-parallax-tilt';
-import profileImage from '../../assets/profile.png';
-import profileImage2 from '../../assets/profile2.png';
+import profileImage from '../../assets/profiell.jpeg';
 
 const About = () => {
   return (
@@ -26,9 +25,9 @@ const About = () => {
             <span className="block mt-1 text-2xl sm:text-3xl md:text-4xl font-bold text-[#8245ec] min-h-[2.5rem]">
               <TypeAnimation
                 sequence={[
-                  'Fullstack Developer', 2000,
-                  'Mern Developer', 2000,
-                  'Coder', 2000,
+                  'Full-Stack Developer', 2000,
+                  'Backend Developer', 2000,
+                  'Software Engineer', 2000,
                   '', 500
                 ]}
                 wrapper="span"
@@ -40,26 +39,32 @@ const About = () => {
             </span>
           </div>
           {/* About Me Paragraph */}
-          <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-8 leading-relaxed">
-            I am a full-stack developer ,building scalable web applications. 
-            Skilled in both front-end and back-end development, 
-            I specialize in the MERN stack and other modern technologies 
-            to create seamless user experiences and efficient solutions.
+          <p className="mb-6 max-w-lg text-base leading-relaxed text-gray-400 sm:text-lg">
+            Full-Stack Developer building scalable MERN applications, backend services, and cloud-powered features. Hands-on with Go, AWS Lambda, structured logging, REST APIs, and Generative AI. Building skills in Agentic AI.
           </p>
-          {/* Resume Button */}
-          <a
-            
-            href="https://drive.google.com/file/d/1mvnY2zOhn74Dx4jmMXd2KjvBJVZnFu0E/view?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block text-white py-3 px-8 rounded-full text-lg font-bold transition duration-300 transform hover:scale-105 shadow-lg"
-            style={{
-              background: 'linear-gradient(90deg, #8245ec, #a855f7)',
-              boxShadow: '0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 40px #8245ec',
-            }}
-          >
-            DOWNLOAD CV
-          </a>
+          <p className="mb-6 rounded-xl border border-purple-400/30 bg-purple-500/10 px-4 py-3 text-sm font-medium text-purple-200">
+            Seeking backend, full-stack, or cloud engineering opportunities, including internships and full-time roles.
+          </p>
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <a
+              href="https://drive.google.com/file/d/1mA02apm9JWh6WY1ezJVHO-GQMA2-KuTu/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex justify-center rounded-full px-7 py-3 text-base font-bold text-white shadow-lg transition duration-300 hover:scale-105"
+              style={{
+                background: 'linear-gradient(90deg, #8245ec, #a855f7)',
+                boxShadow: '0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 40px #8245ec',
+              }}
+            >
+              VIEW RESUME
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex justify-center rounded-full border border-purple-400/60 px-7 py-3 text-base font-semibold text-white transition hover:bg-purple-500/15"
+            >
+              Contact for referral
+            </a>
+          </div>
           
         </div>
         {/* Right Side */}
@@ -74,7 +79,7 @@ const About = () => {
             gyroscope={true}
           >
             <img
-              src={profileImage2}
+              src={profileImage}
               alt="Onkar Godase"
               className="w-full h-full rounded-full object-cover drop-shadow-[0_10px_20px_rgba(130,69,236,0.5)]"
             />

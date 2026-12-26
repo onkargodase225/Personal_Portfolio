@@ -61,6 +61,13 @@ const Contact = () => {
         <p className="text-gray-400 mt-4 text-lg font-semibold">
           I’d love to hear from you—reach out for any opportunities or questions!
         </p>
+        <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-purple-200">
+          If you know a team looking for a backend or full-stack intern, I’d appreciate an introduction.
+          You can also email me directly at{" "}
+          <a className="text-white underline decoration-purple-400 underline-offset-4" href="mailto:onkarlgodase225@gmail.com?subject=Internship%20referral%20for%20Onkar%20Godase">
+            onkarlgodase225@gmail.com
+          </a>.
+        </p>
       </div>
 
       {/* Contact Form */}
